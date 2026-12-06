@@ -1,0 +1,21 @@
+{
+ "generated": "2026-11-26",
+ "source": "test fixture",
+ "count": 9,
+ "apis": {
+  "_exit": {"url": "u", "source": "qnx-libref", "headers": ["unistd.h"], "library": "libc", "link_flag": "-lc"},
+  "fork": {"url": "u", "source": "qnx-libref", "headers": ["process.h", "unistd.h"], "library": "libc", "link_flag": "-lc"},
+  "open": {"url": "u", "source": "qnx-libref", "headers": ["fcntl.h", "sys/stat.h", "sys/types.h"], "library": "libc", "link_flag": "-lc"},
+  "printf": {"url": "u", "source": "qnx-libref", "headers": ["stdio.h"], "library": "libc", "link_flag": "-lc"},
+  "poll": {"url": "u", "source": "qnx-libref", "headers": ["poll.h"], "library": "libc", "link_flag": "-lc"},
+  "socket": {"url": "u", "source": "io-sock (FreeBSD-derived, see Networking APIs)"},
+  "sqrt": {"url": "u", "source": "qnx-libref", "headers": ["math.h"], "library": "libm", "link_flag": "-lm"},
+  "pthread_setname_np": {"url": "u", "source": "qnx-libref", "headers": ["pthread.h"], "library": "libc", "link_flag": "-lc"},
+  "read": {"url": "u", "source": "qnx-libref", "headers": ["unistd.h"], "library": "libc", "link_flag": "-lc"}
+ },
+ "headers": ["fcntl.h", "math.h", "poll.h", "process.h", "pthread.h", "stdio.h", "sys/socket.h", "sys/stat.h", "sys/types.h", "unistd.h"],
+ "constants": {
+  "O_PATH": {"url": "u-open", "mentioned": false},
+  "O_CLOEXEC": {"url": "u-open", "mentioned": true}
+ }
+}
